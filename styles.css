@@ -4818,6 +4818,12 @@ body.landing-editorial.site-bento .ed-footer__links a{
   body.landing-editorial.site-bento .ed-form__submit{
     width:100%;
   }
+  /* The wordmark link is only ~18 px tall; give it a thumb-sized hit area */
+  body.landing-editorial.site-bento .ed-nav__brand{
+    display:inline-flex;
+    align-items:center;
+    min-height:2.5rem;
+  }
   body.landing-editorial.site-bento .bt-contact__email,
   body.landing-editorial.site-bento .footer__email-btn{
     font-size:.7rem;

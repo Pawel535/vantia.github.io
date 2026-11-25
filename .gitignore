@@ -1,0 +1,19 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+
+# Dependencies and tooling
+node_modules/
+npm-debug.log*
+.npm/
+
+# Local env and secrets
+.env
+.env.*
+!.env.example
+
+# Local preview / QA artefacts
+.qa-*.html
+*.local.html

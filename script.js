@@ -693,6 +693,9 @@
     endpoint: 'https://formsubmit.co/ajax/2b3564f146adcea1b08422e8ed1a0c00',
     init() {
       this.form = qs('#contact-form');
+      // Earlier builds kept full submissions (name, e-mail, message) in
+      // localStorage. Purge anything still sitting on a returning device.
+      try { localStorage.removeItem('vantia-submissions'); } catch (_) {}
       if (!this.form) return;
       qsa('.contact-form__input, .contact-form__textarea', this.form).forEach((field) => {
         field.addEventListener('input', () => this.validateField(field));
@@ -770,13 +773,6 @@
         if (payload && (payload.success === false || payload.success === 'false')) {
           throw new Error('FormSubmit rejected');
         }
-
-        // Persist locally as a backup log
-        try {
-          const submissions = JSON.parse(localStorage.getItem('vantia-submissions') || '[]');
-          submissions.push(data);
-          localStorage.setItem('vantia-submissions', JSON.stringify(submissions));
-        } catch (_) {}
 
         // Show success
         this.showNotification(
