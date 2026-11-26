@@ -643,7 +643,7 @@
       const btn = qs('.footer__email-btn');
       if (!btn) return;
       btn.addEventListener('click', () => {
-        navigator.clipboard.writeText('vantia.official@interia.pl').then(() => {
+        navigator.clipboard.writeText('vantia.official@interia.com').then(() => {
           btn.classList.add('is-copied');
           setTimeout(() => btn.classList.remove('is-copied'), 2000);
         });
@@ -803,11 +803,11 @@
         this.showNotification(
           data.lang === 'pl'
             ? (timedOut
-              ? 'Serwer formularza nie odpowiedział. Napisz bezpośrednio na kontakt@vantia.pl.'
-              : 'Nie udało się wysłać formularza. Napisz bezpośrednio na kontakt@vantia.pl.')
+              ? 'Serwer formularza nie odpowiedział. Napisz bezpośrednio na vantia.official@interia.com.'
+              : 'Nie udało się wysłać formularza. Napisz bezpośrednio na vantia.official@interia.com.')
             : (timedOut
-              ? 'The form server did not respond. Please email kontakt@vantia.pl directly.'
-              : 'Could not send the form. Please email kontakt@vantia.pl directly.'),
+              ? 'The form server did not respond. Please email vantia.official@interia.com directly.'
+              : 'Could not send the form. Please email vantia.official@interia.com directly.'),
           'error'
         );
         btn.innerHTML = originalText;
@@ -964,7 +964,7 @@
   };
 
   window.copyEmail = function () {
-    navigator.clipboard.writeText('vantia.official@interia.pl').then(() => {
+    navigator.clipboard.writeText('vantia.official@interia.com').then(() => {
       const btn = qs('.email-copy');
       if (btn) {
         btn.classList.add('show-tooltip');
