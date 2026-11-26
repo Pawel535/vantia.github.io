@@ -759,20 +759,30 @@
       btn.disabled = true;
       btn.innerHTML = '<span class="btn__text" data-lang="pl">Wysyłanie...</span><span class="btn__text" data-lang="en">Sending...</span>';
 
+      // Send with a hard timeout: without it the button stayed on "Sending..."
+      // forever whenever the form service stopped responding.
+      const controller = new AbortController();
+      const timeoutId = setTimeout(() => controller.abort(), 15000);
+
       try {
-        // Send via FormSubmit AJAX endpoint
         const res = await fetch(this.endpoint, {
           method: 'POST',
           body: formData,
-          headers: { 'Accept': 'application/json' }
+          headers: { 'Accept': 'application/json' },
+          signal: controller.signal
         });
+        clearTimeout(timeoutId);
 
-        if (!res.ok) throw new Error('FormSubmitError: ' + res.status);
+        if (!res.ok) throw new Error('FormError: ' + res.status);
 
         const payload = await res.json().catch(() => null);
-        if (payload && (payload.success === false || payload.success === 'false')) {
-          throw new Error('FormSubmit rejected');
-        }
+        const rejected = payload && (
+          payload.success === false ||
+          payload.success === 'false' ||
+          payload.ok === false ||
+          (Array.isArray(payload.errors) && payload.errors.length > 0)
+        );
+        if (rejected) throw new Error('Form rejected');
 
         // Show success
         this.showNotification(
@@ -788,10 +798,16 @@
         btn.innerHTML = originalText;
         btn.disabled = false;
       } catch (error) {
+        clearTimeout(timeoutId);
+        const timedOut = error && error.name === 'AbortError';
         this.showNotification(
           data.lang === 'pl'
-            ? 'Nie udało się wysłać formularza. Napisz bezpośrednio na vantia.official@interia.pl.'
-            : 'Could not send the form. Please email vantia.official@interia.pl directly.',
+            ? (timedOut
+              ? 'Serwer formularza nie odpowiedział. Napisz bezpośrednio na kontakt@vantia.pl.'
+              : 'Nie udało się wysłać formularza. Napisz bezpośrednio na kontakt@vantia.pl.')
+            : (timedOut
+              ? 'The form server did not respond. Please email kontakt@vantia.pl directly.'
+              : 'Could not send the form. Please email kontakt@vantia.pl directly.'),
           'error'
         );
         btn.innerHTML = originalText;
