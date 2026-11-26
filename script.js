@@ -690,6 +690,9 @@
      ══════════════════════════════════════ */
   const ContactForm = {
     form: null,
+    // The endpoint comes from the form's action attribute, so switching the
+    // provider (e.g. Formspree) is a one-line change in index.html and the
+    // no-JS fallback keeps working too. Used only if that attribute is empty.
     endpoint: 'https://formsubmit.co/ajax/2b3564f146adcea1b08422e8ed1a0c00',
     init() {
       this.form = qs('#contact-form');
@@ -764,8 +767,10 @@
       const controller = new AbortController();
       const timeoutId = setTimeout(() => controller.abort(), 15000);
 
+      const endpoint = this.form.getAttribute('action') || this.endpoint;
+
       try {
-        const res = await fetch(this.endpoint, {
+        const res = await fetch(endpoint, {
           method: 'POST',
           body: formData,
           headers: { 'Accept': 'application/json' },
