@@ -767,7 +767,12 @@
       const controller = new AbortController();
       const timeoutId = setTimeout(() => controller.abort(), 15000);
 
-      const endpoint = this.form.getAttribute('action') || this.endpoint;
+      // FormSubmit answers JSON only on its /ajax/ route; the plain action URL
+      // returns an HTML page, which would be parsed as a success.
+      const action = this.form.getAttribute('action') || this.endpoint;
+      const endpoint = action.indexOf('formsubmit.co/') !== -1 && action.indexOf('/ajax/') === -1
+        ? action.replace('formsubmit.co/', 'formsubmit.co/ajax/')
+        : action;
 
       try {
         const res = await fetch(endpoint, {
