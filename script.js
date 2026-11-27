@@ -810,21 +810,31 @@
       } catch (error) {
         clearTimeout(timeoutId);
         const timedOut = error && error.name === 'AbortError';
+        // The mail service is unreliable, so a failed send still hands the
+        // visitor a ready-to-send message instead of a dead end.
+        const mailto = 'mailto:vantia.official@interia.com'
+          + '?subject=' + encodeURIComponent(data.lang === 'pl' ? 'Zapytanie ze strony VANTIA' : 'Enquiry from the VANTIA site')
+          + '&body=' + encodeURIComponent(
+            String(data.name || '') + '\n' + String(data.email || '') + '\n\n' + String(data.message || '')
+          );
+        const link = '<a class="form-notification__link" href="' + mailto + '">'
+          + (data.lang === 'pl' ? 'Otwórz gotową wiadomość' : 'Open a ready email') + '</a>';
         this.showNotification(
           data.lang === 'pl'
             ? (timedOut
-              ? 'Serwer formularza nie odpowiedział. Napisz bezpośrednio na vantia.official@interia.com.'
-              : 'Nie udało się wysłać formularza. Napisz bezpośrednio na vantia.official@interia.com.')
+              ? 'Serwer formularza milczy. ' + link + ' w programie pocztowym albo napisz na vantia.official@interia.com.'
+              : 'Nie udało się wysłać. ' + link + ' w programie pocztowym albo napisz na vantia.official@interia.com.')
             : (timedOut
-              ? 'The form server did not respond. Please email vantia.official@interia.com directly.'
-              : 'Could not send the form. Please email vantia.official@interia.com directly.'),
-          'error'
+              ? 'The form server did not respond. ' + link + ' in your mail app, or write to vantia.official@interia.com.'
+              : 'Could not send the form. ' + link + ' in your mail app, or write to vantia.official@interia.com.'),
+          'error',
+          15000
         );
         btn.innerHTML = originalText;
         btn.disabled = false;
       }
     },
-    showNotification(message, type) {
+    showNotification(message, type, duration = 5000) {
       const el = document.createElement('div');
       el.className = `form-notification form-notification--${type}`;
       el.innerHTML = `
@@ -837,7 +847,7 @@
       setTimeout(() => {
         el.classList.remove('is-visible');
         setTimeout(() => el.remove(), 300);
-      }, 5000);
+      }, duration);
     }
   };
 

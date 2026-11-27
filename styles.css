@@ -4880,3 +4880,6 @@ body.landing-editorial.site-bento .ed-footer__links a{
     padding:5rem var(--bt-gutter) 3.5rem;
   }
 }
+
+.form-notification__link{color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:2px}
+.form-notification__link:hover{opacity:.8}
