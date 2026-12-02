@@ -264,7 +264,7 @@
 
       if (this.hamburger && this.mobileMenu) {
         this.hamburger.setAttribute('aria-expanded', 'false');
-        this.mobileMenu.setAttribute('aria-hidden', 'true');
+        this.mobileMenu.setAttribute('inert', '');
       }
 
       window.addEventListener('scroll', () => {
@@ -309,7 +309,8 @@
       const open = this.hamburger.classList.toggle('is-open');
       this.mobileMenu.classList.toggle('is-open', open);
       this.hamburger.setAttribute('aria-expanded', open ? 'true' : 'false');
-      this.mobileMenu.setAttribute('aria-hidden', open ? 'false' : 'true');
+      this.mobileMenu.toggleAttribute('inert', !open);
+      if (!open && this.mobileMenu.contains(document.activeElement)) this.hamburger.focus();
       document.documentElement.style.overflow = open ? 'hidden' : '';
       document.body.style.overflow = open ? 'hidden' : '';
       document.body.classList.toggle('menu-open', open);
@@ -318,7 +319,11 @@
       if (this.hamburger) this.hamburger.classList.remove('is-open');
       if (this.mobileMenu) this.mobileMenu.classList.remove('is-open');
       if (this.hamburger) this.hamburger.setAttribute('aria-expanded', 'false');
-      if (this.mobileMenu) this.mobileMenu.setAttribute('aria-hidden', 'true');
+      if (this.mobileMenu) {
+        const hadFocus = this.mobileMenu.contains(document.activeElement);
+        this.mobileMenu.setAttribute('inert', '');
+        if (hadFocus && this.hamburger) this.hamburger.focus();
+      }
       document.documentElement.style.overflow = '';
       document.body.style.overflow = '';
       document.body.classList.remove('menu-open');
@@ -336,12 +341,12 @@
     current: 'pl',
     meta: {
       pl: {
-        title: 'VANTIA Studio - Strony internetowe z charakterem',
-        description: 'VANTIA Studio projektuje dopracowane strony internetowe, portfolio i systemy front-end dla marek, które potrzebują wyrazistego kierunku, jakości i przejrzystości.'
+        title: 'Strony internetowe dla małych firm w 48 h | VANTIA',
+        description: 'Strony dla małych firm gotowe w 48 godzin. Cennik od 499 zł, lekki kod, SEO i opieka po publikacji.'
       },
       en: {
-        title: 'VANTIA Studio - Editorial Digital Direction',
-        description: 'VANTIA Studio is an editorial digital agency for art-directed websites, portfolio systems, and front-end builds with restraint, clarity, and a strong point of view.'
+        title: 'Websites for small businesses in 48 hours | VANTIA',
+        description: 'Websites for small businesses, ready in 48 hours. Pricing from 499 zł, light code, SEO and care after launch.'
       }
     },
     init() {
@@ -356,10 +361,34 @@
       qsa('.lang-switch__btn').forEach((btn) => {
         btn.addEventListener('click', () => this.apply(btn.dataset.langBtn));
       });
+      this.syncVisibility();
       this.syncMeta();
+    },
+    /* The inactive language is marked `hidden` in the HTML (and lang-tagged) so
+       crawlers see one language; this keeps that in step with the switcher. */
+    syncVisibility() {
+      qsa('[data-lang]').forEach((el) => {
+        const active = el.getAttribute('data-lang') === this.current;
+        if (active) el.removeAttribute('hidden');
+        else el.setAttribute('hidden', '');
+      });
     },
     apply(lang) {
       if (this.current === lang) return; /* no-op if already active */
+      /* Pages with a real translated counterpart declare it as hreflang;
+         switching there is a navigation, not a text swap. */
+      const alt = document.querySelector('link[rel="alternate"][hreflang="' + lang + '"]');
+      if (alt) {
+        const href = alt.getAttribute('href');
+        if (href) {
+          /* Stay on the current host: hreflang is absolute, a preview is not production. */
+          const target = new URL(href, window.location.href);
+          if (target.pathname !== window.location.pathname) {
+            window.location.href = target.pathname + target.search + target.hash;
+            return;
+          }
+        }
+      }
       this.current = lang;
       localStorage.setItem('vantia-lang', lang);
       document.documentElement.setAttribute('data-active-lang', lang);
@@ -368,10 +397,17 @@
         btn.classList.toggle('is-active', btn.dataset.langBtn === lang);
         btn.setAttribute('aria-pressed', btn.dataset.langBtn === lang ? 'true' : 'false');
       });
+      this.syncVisibility();
       this.syncMeta();
     },
     syncMeta() {
+      /* Only the homepage owns the homepage title: rewriting <title> on a
+         subpage replaced its own metadata with the landing page's. */
       if (!document.body.classList.contains('landing-editorial')) return;
+      const path = window.location.pathname;
+      if (!(path === '/' || path === '' || /\/index\.html$/.test(path))) return;
+      /* The /en/ homepage has its own English metadata; never overwrite it. */
+      if (/\/en\//.test(path)) return;
       const meta = this.meta[this.current] || this.meta.pl;
       document.title = meta.title;
       const description = qs('meta[name="description"]');
@@ -932,7 +968,8 @@
         toggle.setAttribute('aria-expanded', 'false');
         toggle.setAttribute('aria-label', lang === 'pl' ? 'Otwórz nawigację' : 'Open navigation');
         mobileMenu.classList.remove('is-open');
-        mobileMenu.setAttribute('aria-hidden', 'true');
+        if (mobileMenu.contains(document.activeElement)) toggle.focus();
+        mobileMenu.setAttribute('inert', '');
         document.body.classList.remove('menu-open');
       };
 
@@ -945,7 +982,8 @@
             ? (lang === 'pl' ? 'Zamknij nawigację' : 'Close navigation')
             : (lang === 'pl' ? 'Otwórz nawigację' : 'Open navigation'));
           mobileMenu.classList.toggle('is-open', isOpen);
-          mobileMenu.setAttribute('aria-hidden', String(!isOpen));
+          mobileMenu.toggleAttribute('inert', !isOpen);
+          if (!isOpen) toggle.focus();
           document.body.classList.toggle('menu-open', isOpen);
         });
       }

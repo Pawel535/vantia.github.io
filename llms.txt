@@ -1,0 +1,55 @@
+# VANTIA Studio
+
+> Studio jednoosobowe (Paweł) projektujące i wdrażające strony internetowe dla małych firm. Wdrożenie w 48 godzin od kompletu materiałów. Pakiety: Core 499 zł (cena premierowa dla pierwszych 3 firm, potem 599 zł), Expand 1499 zł do 5 podstron, Premium od 2499 zł. Opieka po publikacji 79–149 zł/mies. Kontakt: telefon +48 533 146 211, e-mail vantia.official@interia.com. Lokalizacja: Wyry (powiat mikołowski, przy Tychach), obsługa: Wyry, Tychy, Mikołów, Katowice. Strona w dwóch językach: polskim (/) i angielskim (/en/).
+
+## Strony
+
+- [Strona główna](https://vantia.vercel.app/): oferta, cennik, zakres usług, SEO, kontakt.
+- [O mnie](https://vantia.vercel.app/o-mnie.html): kim jestem, jak pracuję, co dostajesz.
+- [Portfolio](https://vantia.vercel.app/portfolio.html): sześć koncepcji stron dla różnych branż.
+- [Blog](https://vantia.vercel.app/blog.html): artykuły o designie, SEO, konwersji i wydajności.
+- [Regulamin](https://vantia.vercel.app/terms.html): zasady wyceny, płatności i poprawek.
+- [Polityka prywatności](https://vantia.vercel.app/privacy.html): dane, cookies, analityka.
+- [English version](https://vantia.vercel.app/en/index.html): websites for small businesses, pricing, portfolio.
+
+## O autorze
+
+- [Paweł — o mnie](https://vantia.vercel.app/o-mnie.html): projektuje i wdraża strony dla małych firm, samodzielnie, bez podwykonawców.
+- [About (EN)](https://vantia.vercel.app/en/about.html): same information in English.
+- Firma: VANTIA Studio, Wyry (powiat mikołowski, przy Tychach), województwo śląskie.
+- Kontakt: +48 533 146 211, vantia.official@interia.com.
+- Wizytówka Google: https://g.page/r/CdjHsw6TDDQCEBM (opinie i dane firmy).
+- Języki: polski, angielski. Realizacje: strony wizytówkowe i sprzedażowe dla usług lokalnych, wdrożenie w 48 h od kompletu materiałów, opieka po publikacji.
+
+## Artykuły
+
+- [Ile kosztuje strona internetowa dla małej firmy w 2026](https://vantia.vercel.app/blog/ile-kosztuje-strona-2026.html): widełki cen, koszty roczne, pułapki w umowach.
+- [Strona w 48 godzin: co musi być gotowe](https://vantia.vercel.app/blog/strona-w-48-godzin.html): proces, materiały, harmonogram.
+- [Google Business Profile](https://vantia.vercel.app/blog/google-business-profile.html): wizytówka Google krok po kroku, lokalne frazy.
+- [Checklista strony: 24 punkty przed publikacją](https://vantia.vercel.app/blog/checklista-strony.html): techniczna i treściowa lista kontrolna.
+- [SEO i SGE w 2026](https://vantia.vercel.app/blog/seo-2026.html): jak wejść do wyników sterowanych przez AI.
+- [Design, który sprzedaje](https://vantia.vercel.app/blog/design-sprzedaz.html): dziewięć decyzji projektowych.
+- [Premium branding online](https://vantia.vercel.app/blog/branding-premium.html): spójność, typografia, ton.
+- [UX, copy i zapytania](https://vantia.vercel.app/blog/ux-konwersja.html): ścieżka od nagłówka do formularza.
+- [Szybkość strony: plan naprawy](https://vantia.vercel.app/blog/wydajnosc-personalizacja.html): Core Web Vitals, budżet wydajności.
+
+## Fakty
+
+- Ceny brutto. 50% zaliczki przed startem, 50% przed publikacją. W każdej cenie 2 rundy poprawek, kolejne 99 zł/runda.
+- Wdrożenie liczone od otrzymania kompletu materiałów.
+- Stack: statyczny HTML, CSS, lekki JavaScript, bez frameworka po stronie klienta. Hosting: Vercel.
+- Obrazy w WebP z trzema szerokościami; fonty ładowane asynchronicznie.
+- Formularz kontaktowy obsługiwany przez FormSubmit.
+- Fonty i obrazy są hostowane lokalnie (brak zapytań do Google Fonts / Unsplash).
+- Strona ma dane strukturalne: ProfessionalService (telefon, miejscowość, obszar obsługi), BlogPosting, BreadcrumbList.
+- Wizytówka Google: w przygotowaniu (dane firmy już spójne na stronie).
+
+## Pytania
+
+- [Ile kosztuje strona dla małej firmy?](https://vantia.vercel.app/blog/ile-kosztuje-strona-2026.html)
+- [Co zawiera pakiet Core?](https://vantia.vercel.app/#pricing)
+- [Jak wygląda proces wdrożenia?](https://vantia.vercel.app/blog/strona-w-48-godzin.html)
+
+## English
+
+Every article has an English version under https://vantia.vercel.app/en/blog/ (same slugs), paired with the Polish original via hreflang. English site: /en/index.html, /en/portfolio.html, /en/privacy.html, /en/terms.html, /en/blog.html.

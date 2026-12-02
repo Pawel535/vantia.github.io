@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en" data-active-lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Site speed: a fix plan from 2 s to 0.8 s</title>
+<meta name="description" content="Why speed, security and restraint decide whether traffic turns into clients. Concrete thresholds, numbers and fixes you can implement this week."/>
+<meta name="author" content="VANTIA Studio"/>
+<meta name="robots" content="index, follow"/>
+<meta name="language" content="en"/>
+<meta property="og:type" content="article"/>
+<meta property="og:url" content="https://vantia.vercel.app/en/blog/wydajnosc-personalizacja.html"/>
+<meta property="og:title" content="Site speed: a fix plan from 2 s to 0.8 s"/>
+<meta property="og:description" content="Why speed, security and restraint decide whether traffic turns into clients."/>
+<meta property="og:image" content="https://vantia.vercel.app/assets/og/en/wydajnosc-personalizacja.png"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Site speed: a fix plan from 2 s to 0.8 s"/>
+<meta name="twitter:description" content="Why speed, security and restraint decide whether traffic turns into clients."/>
+<meta name="twitter:image" content="https://vantia.vercel.app/assets/og/en/wydajnosc-personalizacja.png"/>
+<link rel="alternate" hreflang="pl" href="https://vantia.vercel.app/blog/wydajnosc-personalizacja.html"/>
+<link rel="alternate" hreflang="en" href="https://vantia.vercel.app/en/blog/wydajnosc-personalizacja.html"/>
+<link rel="alternate" hreflang="x-default" href="https://vantia.vercel.app/blog/wydajnosc-personalizacja.html"/>
+<link rel="canonical" href="https://vantia.vercel.app/en/blog/wydajnosc-personalizacja.html" href="https://vantia.vercel.app/blog/wydajnosc-personalizacja.html"/>
+<link rel="shortcut icon" href="../../favicon.png" type="image/png">
+<link rel="icon" href="../../favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="../../favicon.png">
+    <noscript></noscript>
+
+<link rel="preload" href="../../assets/fonts/cormorant-garamond-400-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/outfit-400-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../fonts.css?v=20261201">
+<link rel="stylesheet" href="../../styles.min.css?v=20261208">
+<script>
+  (function () {
+    try {
+      var storedLang = localStorage.getItem('vantia-lang');
+      var initialLang = storedLang || 'pl';
+      var storedTheme = localStorage.getItem('vantia-theme');
+      var initialTheme = storedTheme || 'dark';
+      document.documentElement.setAttribute('data-active-lang', initialLang);
+      document.documentElement.setAttribute('lang', initialLang === 'pl' ? 'pl-PL' : 'en');
+      document.documentElement.setAttribute('data-theme', initialTheme);
+    } catch (e) {}
+  })();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Speed looks premium too — a site fix plan",
+  "author": {
+    "@type": "Person",
+    "name": "Paweł",
+    "url": "https://vantia.vercel.app/"
+  },
+  "datePublished": "2026-04-13",
+  "image": "https://vantia.vercel.app/assets/og/en/wydajnosc-personalizacja.png",
+  "publisher": {
+    "@type": "Organization",
+    "name": "VANTIA Studio",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://vantia.vercel.app/favicon.png",
+      "width": 512,
+      "height": 512
+    }
+  },
+  "dateModified": "2026-12-01",
+  "inLanguage": "en",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://vantia.vercel.app/en/blog/wydajnosc-personalizacja.html"
+  },
+  "description": "Why speed, security and restraint decide whether traffic turns into clients.",
+  "articleSection": "Performance",
+  "wordCount": 803
+}
+</script>
+</head>
+<body class="landing-editorial site-bento">
+<a href="#main" class="ed-skip skip-link">
+  
+  <span>Skip to content</span>
+</a>
+<div class="ed-progress scroll-progress" aria-hidden="true"></div>
+
+<header class="ed-nav" data-ed-nav>
+  <a class="ed-nav__brand" href="../../index.html"><span>VANTIA</span><span>Studio</span></a>
+  <nav class="ed-nav__links" aria-label="Główna nawigacja">
+    <a href="../../index.html#work"> <span>Work</span></a>
+    <a href="../../index.html#disciplines"> <span>Services</span></a>
+    <a href="../../index.html#pricing"> <span>Pricing</span></a>
+    <a href="../../portfolio.html">Portfolio</a>
+    <a href="../../blog.html">Blog</a>
+  </nav>
+  <div class="ed-nav__actions">
+    <div class="lang-switch ed-lang-switch">
+      <button class="lang-switch__btn is-active" type="button" data-lang-btn="pl">PL</button>
+      <button class="lang-switch__btn" type="button" data-lang-btn="en">EN</button>
+    </div>
+    <div class="theme-switch ed-theme-switch">
+      <button class="theme-switch__btn is-active" type="button" data-theme-btn="light">
+         <span>Light</span>
+      </button>
+      <button class="theme-switch__btn" type="button" data-theme-btn="dark">
+         <span>Dark</span>
+      </button>
+    </div>
+    <a class="ed-nav__commission magnetic" href="../../index.html#contact"> <span>Contact</span></a>
+  </div>
+  <button class="ed-nav__toggle" type="button" aria-label="Otwórz menu" aria-expanded="false" data-ed-menu-toggle><span></span><span></span></button>
+</header>
+
+<div class="ed-mobile" inert data-ed-mobile-menu>
+  <nav class="ed-mobile__panel" aria-label="Menu mobilne">
+    <div class="ed-mobile__controls">
+      <div class="lang-switch">
+        <button class="lang-switch__btn is-active" type="button" data-lang-btn="pl">PL</button>
+        <button class="lang-switch__btn" type="button" data-lang-btn="en">EN</button>
+      </div>
+      <div class="theme-switch">
+        <button class="theme-switch__btn is-active" type="button" data-theme-btn="light">
+           <span>Light</span>
+        </button>
+        <button class="theme-switch__btn" type="button" data-theme-btn="dark">
+           <span>Dark</span>
+        </button>
+      </div>
+    </div>
+    <a href="../../index.html#work"> <span>Work</span></a>
+    <a href="../../index.html#disciplines"> <span>Services</span></a>
+    <a href="../../index.html#pricing"> <span>Pricing</span></a>
+    <a href="../../portfolio.html">Portfolio</a>
+    <a href="../../blog.html">Blog</a>
+    <a href="../../index.html#contact"> <span>Contact</span></a>
+  </nav>
+</div>
+
+<main id="main">
+<a href="../../blog.html" class="back-link">←  <span>Back to blog</span></a>
+<article>
+<div class="meta"><time datetime="2026-04-13">13.04.2026</time> | PERFORMANCE | Paweł, VANTIA Studio</div>
+<h1>Speed looks premium too — <b>a site fix plan</b></h1>
+<div class="content">
+<p>A slow site ruins the effect even when it looks good. Visitors do not analyse why they are waiting — they go back to the results and click a competitor. Below is the order of fixes that gives the biggest effect with the least risk, and what is not worth doing.</p>
+<figure class="article-figure"><img src="../../assets/img/1629909613654-28e377c37b09-1400.webp" srcset="../../assets/img/1629909613654-28e377c37b09-1000.webp 1000w, ../../assets/img/1629909613654-28e377c37b09-1200.webp 1200w, ../../assets/img/1629909613654-28e377c37b09-1400.webp 1400w" sizes="(max-width: 60rem) 100vw, 760px" alt="Dental clinic concept — a light page instead of plugins" width="1400" height="936" loading="lazy" decoding="async"></figure>
+
+
+<h2>1. Measure before you fix</h2>
+<p>Without measurement there is no optimisation. Three sources are enough: PageSpeed Insights (lab and field data), the Network tab in browser tools (what actually loads and in what order) and a server report (compression, cache headers). Watch LCP — the largest element in the first view — because it drives the impression of speed.</p>
+
+<h2>2. Images: 80% of the problem on most sites</h2>
+<p>Four-megabyte phone photos and hotlinked stock images are standard in the projects we are asked to fix. What we do:</p>
+<ul>
+<li>WebP (or AVIF) at 75–82 compression — no visible loss, half the weight.</li>
+<li>Three widths per photo (e.g. 600, 1000, 1400 px) and <code>srcset</code>, so a phone does not download the desktop version.</li>
+<li><code>width</code> and <code>height</code> attributes — no layout shift (CLS).</li>
+<li>Hero image with <code>fetchpriority="high"</code>, everything else <code>loading="lazy"</code>.</li>
+</ul>
+
+<h2>3. Fonts: the most common silent LCP killer</h2>
+<p>Two families with eight weights each is several hundred kilobytes blocking render. Solutions: only the weights you use, <code>display=swap</code>, loading the font stylesheet asynchronously (<code>media="print"</code> switched to <code>all</code> on load), <code>preconnect</code> to the font server. The alternative we choose more and more: a system font for body copy and one decorative face for headings.</p>
+
+<h2>4. Code and assets</h2>
+<p>Static HTML beats a CMS because there is no assembly step on each request. Next: minify CSS and JS, remove unused libraries, no third-party widgets in the first view (maps, chat, pixels). Every script from a foreign domain is an extra connection and an extra point of failure.</p>
+
+<h2>5. Cache and headers</h2>
+<p>Versioned files (e.g. <code>styles.min.css?v=20261208</code>) can be cached for a year with <code>immutable</code>. HTML — short, with revalidation. Add Brotli compression and HSTS. On Vercel this is one <code>vercel.json</code> file, no server access needed.</p>
+
+<h2>6. What pays off and what wastes time</h2>
+<p>Biggest return: images, fonts, caching. Medium: minification and critical CSS. Smallest: micro-optimising JS on a site downloading 6 MB of photos. Do not start "improving" code before checking asset weight — order matters.</p>
+<div class="highlight">The rule: remove megabytes first, milliseconds later.</div>
+
+<h2>7. Security as part of performance</h2>
+<p>A site without HTTPS in 2026 is a bug, not a choice. Then: <code>X-Content-Type-Options</code>, <code>Referrer-Policy</code>, <code>Permissions-Policy</code> headers, no inline scripts from foreign sources, current dependencies. A secure site loads predictably — and predictability is also perceived speed.</p>
+
+<h2>8. Performance budget</h2>
+<p>Optimisation without a limit ends with a four-megabyte site a month later, because someone added a PNG background. So we set a budget at the start:</p>
+<ul>
+<li>Page HTML: under 100 kB.</li>
+<li>CSS: under 60 kB compressed.</li>
+<li>JavaScript: under 80 kB, zero libraries when 200 lines of our own code will do.</li>
+<li>Images in the first view: under 400 kB combined.</li>
+<li>Fonts: at most two files, under 120 kB combined.</li>
+<li>The whole page on first mobile load: under 1.5 MB.</li>
+</ul>
+<p>Those numbers can be checked in the Network tab in two minutes and need no paid tool.</p>
+
+<h2>9. How not to break it after a month</h2>
+<p>Performance regression almost never comes from one big change. It is a series: a new uncompressed photo, one more analytics script, a chat plugin, a third typeface "just for one heading". Three habits stop it:</p>
+<ul>
+<li>Every new image goes through the same compression step before it reaches the repository.</li>
+<li>Every new script needs a reason: what it measures or does that cannot be done without it.</li>
+<li>Once a month you save the PageSpeed result in a note. A 200 kB gain is visible immediately.</li>
+</ul>
+<p>A separate point: a static site has no "updates that break". That is the most common reason small businesses come back to us a year later asking to rescue a CMS site.</p>
+
+<h2>10. Personalisation, in moderation</h2>
+<p>Swapping content based on traffic source (a different headline for a campaign, for example) can lift conversion, but every personalisation script adds latency and SEO risk if the content differs for a crawler and a visitor. The safe version: personalisation at the UTM level and one sentence in the hero, not the whole page.</p>
+
+<h2>11. How long it takes</h2>
+<p>Audit plus image and font fixes: one working day. Cache and header rebuild: an hour. The lab effect is visible immediately; field data follows in two to four weeks, because Google needs time to re-measure. I do not promise a specific score — I promise the difference will be visible in Network and in PSI.</p>
+<p>To see a site built to this list, the <a href="../../index.html">VANTIA homepage</a> is exactly that stack: static HTML, WebP, async fonts, immutable cache.</p>
+<h2>Who writes this</h2>
+<p><strong>Paweł, VANTIA Studio.</strong> I design and build websites for small businesses. See <a href="../../index.html#pricing">pricing</a>, <a href="../../portfolio.html">site concepts</a> and <a href="../../index.html#contact">how to get in touch</a>.</p>
+<h2>Read next</h2>
+<ul>
+<li><a href="branding-premium.html">Premium branding online: what makes a brand look pricier</a></li>
+<li><a href="checklista-strony.html">Website checklist: 24 points before launch</a></li>
+<li><a href="../../portfolio.html">Six site concepts</a></li>
+
+<li><a href="seo-2026.html">SEO and AI answers in 2026: getting into AI results</a></li></ul>
+</div>
+</article>
+</main>
+
+<footer class="ed-footer">
+  <div>
+    <a class="ed-footer__brand" href="../../index.html">VANTIA Studio</a>
+    <p class="ed-footer__fine"><span>Wyry, Poland</span> · <a href="tel:+48533146211">533 146 211</a></p>
+    <p> <span>Premium websites, landing pages and simple web apps.</span></p>
+    <button class="footer__email-btn" type="button" aria-label="vantia.official@interia.com - Copy email address">
+      <span class="footer__email-text">vantia.official@interia.com</span>
+      <span class="footer__email-tooltip">
+        
+        <span>Copied</span>
+      </span>
+    </button>
+  </div>
+  <nav class="ed-footer__links" aria-label="Stopka">
+    <a href="../../index.html#work"> <span>Work</span></a>
+    <a href="../../portfolio.html">Portfolio</a>
+    <a href="../../blog.html">Blog</a>
+    <a href="../privacy.html"> <span>Privacy</span></a>
+    <a href="../terms.html"> <span>Terms</span></a>
+    <a href="../about.html">About</a>
+  </nav>
+  <p class="ed-footer__fine">&copy; 2026 VANTIA Studio.  <span>All rights reserved.</span></p>
+</footer>
+
+<div class="cookie" role="dialog" aria-label="Cookie consent">
+  <div class="cookie__inner">
+    <div class="cookie__title">
+      
+      <span>Cookies</span>
+    </div>
+    <p class="cookie__text">
+      
+      <span>We use cookies to analyze traffic and improve VANTIA. Do you consent?</span>
+    </p>
+    <div class="cookie__actions">
+      <button class="cookie__btn cookie__btn--accept">
+        
+        <span>Accept</span>
+      </button>
+      <button class="cookie__btn cookie__btn--decline">
+        
+        <span>Decline</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<script src="../../script.min.js?v=20261210" defer></script>
+</body>
+</html>

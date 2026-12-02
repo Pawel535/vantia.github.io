@@ -4,35 +4,35 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Blog — design, SEO i konwersja | VANTIA Studio</title>
-<meta name="description" content="Praktyczne artykuły o designie, SEO, konwersji, brandingu premium i wydajności stron. Bez żargonu.">
-<meta name="keywords" content="blog VANTIA, design, SEO, konwersja, branding premium, strony internetowe">
+<meta name="description" content="Praktyczne artykuły o designie, SEO, konwersji, brandingu premium i wydajności stron. Konkretne liczby, przykłady z projektów i zero żargonu.">
 <meta name="author" content="VANTIA Studio">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#F4F5F7">
+<meta name="theme-color" content="#0D0F13">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://vantia.vercel.app/blog.html">
 <meta property="og:title" content="Blog — design, SEO i konwersja | VANTIA Studio">
-<meta property="og:description" content="Artykuły o designie, SEO i konwersji bez przesadnego żargonu.">
+<meta property="og:description" content="Praktyczne artykuły o designie, SEO, konwersji, brandingu premium i wydajności stron. Bez żargonu.">
 <meta property="og:site_name" content="VANTIA Studio">
 <meta property="og:locale" content="pl_PL">
 <meta property="og:image" content="https://vantia.vercel.app/assets/og-vantia.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Blog — design, SEO i konwersja | VANTIA Studio">
-<meta name="twitter:description" content="Design, SEO, konwersja i branding premium prostym językiem.">
+<meta name="twitter:description" content="Praktyczne artykuły o designie, SEO, konwersji, brandingu premium i wydajności stron. Bez żargonu.">
 <meta name="twitter:image" content="https://vantia.vercel.app/assets/og-vantia.png">
+<link rel="alternate" hreflang="pl" href="https://vantia.vercel.app/blog.html"/>
+<link rel="alternate" hreflang="en" href="https://vantia.vercel.app/en/blog.html"/>
+<link rel="alternate" hreflang="x-default" href="https://vantia.vercel.app/blog.html"/>
 <link rel="canonical" href="https://vantia.vercel.app/blog.html">
-<link rel="alternate" hreflang="pl" href="https://vantia.vercel.app/blog.html">
-<link rel="alternate" hreflang="x-default" href="https://vantia.vercel.app/blog.html">
 <link rel="shortcut icon" href="favicon.png" type="image/png">
 <link rel="icon" href="favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="favicon.png">
 <link rel="manifest" href="site.webmanifest">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=DM+Mono:wght@300;400&family=Outfit:wght@300;400;500;600;700&display=swap">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=DM+Mono:wght@300;400&family=Outfit:wght@300;400;500;600;700&display=swap" media="print" onload="this.media='all'">
-    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=DM+Mono:wght@300;400&family=Outfit:wght@300;400;500;600;700&display=swap"></noscript>
-<link rel="stylesheet" href="styles.min.css?v=20261134">
+    <noscript></noscript>
+
+<link rel="preload" href="assets/fonts/cormorant-garamond-400-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/outfit-400-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css?v=20261201">
+<link rel="stylesheet" href="styles.min.css?v=20261208">
 <script>
   (function () {
     try {
@@ -44,20 +44,40 @@
     } catch (e) {}
   })();
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Strona główna",
+      "item": "https://vantia.vercel.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://vantia.vercel.app/blog.html"
+    }
+  ]
+}
+</script>
 </head>
 <body class="landing-editorial site-bento">
 <a href="#main" class="ed-skip skip-link">
-  <span data-lang="pl">Przejdź do treści</span>
-  <span data-lang="en">Skip to content</span>
+  <span data-lang="pl" lang="pl">Przejdź do treści</span>
+  <span data-lang="en" lang="en" hidden>Skip to content</span>
 </a>
 <div class="ed-progress scroll-progress" aria-hidden="true"></div>
 
 <header class="ed-nav" data-ed-nav>
   <a class="ed-nav__brand" href="index.html"><span>VANTIA</span><span>Studio</span></a>
   <nav class="ed-nav__links" aria-label="Główna nawigacja">
-    <a href="index.html#work"><span data-lang="pl">Projekty</span><span data-lang="en">Work</span></a>
-    <a href="index.html#disciplines"><span data-lang="pl">Usługi</span><span data-lang="en">Services</span></a>
-    <a href="index.html#pricing"><span data-lang="pl">Cennik</span><span data-lang="en">Pricing</span></a>
+    <a href="index.html#work"><span data-lang="pl" lang="pl">Projekty</span> <span data-lang="en" lang="en" hidden>Work</span></a>
+    <a href="index.html#disciplines"><span data-lang="pl" lang="pl">Usługi</span> <span data-lang="en" lang="en" hidden>Services</span></a>
+    <a href="index.html#pricing"><span data-lang="pl" lang="pl">Cennik</span> <span data-lang="en" lang="en" hidden>Pricing</span></a>
     <a href="portfolio.html">Portfolio</a>
     <a href="blog.html" aria-current="page">Blog</a>
   </nav>
@@ -68,22 +88,22 @@
     </div>
     <div class="theme-switch ed-theme-switch">
       <button class="theme-switch__btn is-active" type="button" data-theme-btn="light">
-        <span data-lang="pl">Jasny</span><span data-lang="en">Light</span>
+        <span data-lang="pl" lang="pl">Jasny</span> <span data-lang="en" lang="en" hidden>Light</span>
       </button>
       <button class="theme-switch__btn" type="button" data-theme-btn="dark">
-        <span data-lang="pl">Ciemny</span><span data-lang="en">Dark</span>
+        <span data-lang="pl" lang="pl">Ciemny</span> <span data-lang="en" lang="en" hidden>Dark</span>
       </button>
     </div>
     <a class="ed-nav__commission magnetic" href="index.html#contact">
-      <span data-lang="pl">Napisz</span>
-      <span data-lang="en">Contact</span>
+      <span data-lang="pl" lang="pl">Napisz</span>
+      <span data-lang="en" lang="en" hidden>Contact</span>
       <svg class="ed-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
     </a>
   </div>
   <button class="ed-nav__toggle" type="button" aria-label="Otwórz menu" aria-expanded="false" data-ed-menu-toggle><span></span><span></span></button>
 </header>
 
-<div class="ed-mobile" aria-hidden="true" data-ed-mobile-menu>
+<div class="ed-mobile" inert data-ed-mobile-menu>
   <nav class="ed-mobile__panel" aria-label="Menu mobilne">
     <div class="ed-mobile__controls">
       <div class="lang-switch">
@@ -92,122 +112,152 @@
       </div>
       <div class="theme-switch">
         <button class="theme-switch__btn is-active" type="button" data-theme-btn="light">
-          <span data-lang="pl">Jasny</span><span data-lang="en">Light</span>
+          <span data-lang="pl" lang="pl">Jasny</span> <span data-lang="en" lang="en" hidden>Light</span>
         </button>
         <button class="theme-switch__btn" type="button" data-theme-btn="dark">
-          <span data-lang="pl">Ciemny</span><span data-lang="en">Dark</span>
+          <span data-lang="pl" lang="pl">Ciemny</span> <span data-lang="en" lang="en" hidden>Dark</span>
         </button>
       </div>
     </div>
-    <a href="index.html#work"><span data-lang="pl">Projekty</span><span data-lang="en">Work</span></a>
-    <a href="index.html#disciplines"><span data-lang="pl">Usługi</span><span data-lang="en">Services</span></a>
-    <a href="index.html#pricing"><span data-lang="pl">Cennik</span><span data-lang="en">Pricing</span></a>
+    <a href="index.html#work"><span data-lang="pl" lang="pl">Projekty</span> <span data-lang="en" lang="en" hidden>Work</span></a>
+    <a href="index.html#disciplines"><span data-lang="pl" lang="pl">Usługi</span> <span data-lang="en" lang="en" hidden>Services</span></a>
+    <a href="index.html#pricing"><span data-lang="pl" lang="pl">Cennik</span> <span data-lang="en" lang="en" hidden>Pricing</span></a>
     <a href="portfolio.html">Portfolio</a>
     <a href="blog.html">Blog</a>
-    <a href="index.html#contact"><span data-lang="pl">Kontakt</span><span data-lang="en">Contact</span></a>
+    <a href="index.html#contact"><span data-lang="pl" lang="pl">Kontakt</span> <span data-lang="en" lang="en" hidden>Contact</span></a>
   </nav>
 </div>
 
 <main id="main" class="bt-page bt-page--blog" data-page="blog">
   <section class="portfolio-hero">
     <span class="ed-hero__kicker ed-load ed-load--instant">Blog / VANTIA Studio</span>
-    <h1 class="ed-work__title ed-load"><span data-lang="pl">Design, SEO i konwersja prostym językiem.</span><span data-lang="en">Design, SEO and conversion in plain language.</span></h1>
-    <p class="ed-work__note ed-load"><span data-lang="pl">Bez wykładu jak z doktoratu. Krótko: co poprawić na stronie, żeby wyglądała lepiej i działała lepiej.</span><span data-lang="en">No academic lecture. Short and clear: what to improve so your site looks and works better.</span></p>
+    <h1 class="ed-work__title ed-load"><span>Design, SEO i konwersja prostym językiem.</span></h1>
+    <p class="ed-work__note ed-load"><span data-lang="pl" lang="pl">Bez wykładu jak z doktoratu. Krótko: co poprawić na stronie, żeby wyglądała lepiej i działała lepiej.</span> <span data-lang="en" lang="en" hidden>No academic lecture. Short and clear: what to improve so your site looks and works better.</span></p>
   </section>
 
   <section class="portfolio-filter" data-filter-group data-filter-target="#article-grid" aria-label="Filtry bloga">
-    <button class="filter-btn is-active" type="button" data-filter="all"><span data-lang="pl">Wszystkie</span><span data-lang="en">All</span></button>
+    <button class="filter-btn is-active" type="button" data-filter="all"><span data-lang="pl" lang="pl">Wszystkie</span> <span data-lang="en" lang="en" hidden>All</span></button>
     <button class="filter-btn" type="button" data-filter="design">Design</button>
     <button class="filter-btn" type="button" data-filter="seo">SEO</button>
     <button class="filter-btn" type="button" data-filter="branding">Branding</button>
-    <button class="filter-btn" type="button" data-filter="konwersja"><span data-lang="pl">Konwersja</span><span data-lang="en">Conversion</span></button>
+    <button class="filter-btn" type="button" data-filter="konwersja"><span data-lang="pl" lang="pl">Konwersja</span> <span data-lang="en" lang="en" hidden>Conversion</span></button>
+    <button class="filter-btn" type="button" data-filter="biznes"><span data-lang="pl" lang="pl">Biznes</span> <span data-lang="en" lang="en" hidden>Business</span></button>
+    <button class="filter-btn" type="button" data-filter="proces"><span data-lang="pl" lang="pl">Proces</span> <span data-lang="en" lang="en" hidden>Process</span></button>
+    <button class="filter-btn" type="button" data-filter="lokalne"><span data-lang="pl" lang="pl">Lokalne</span> <span data-lang="en" lang="en" hidden>Local</span></button>
+    <button class="filter-btn" type="button" data-filter="praktyka"><span data-lang="pl" lang="pl">Praktyka</span> <span data-lang="en" lang="en" hidden>Practice</span></button>
   </section>
 
   <section class="article-grid-clean" id="article-grid">
-    <a class="article-card-real article-card-real--featured ed-reveal" data-cat="design" href="blog/design-sprzedaz.html">
-      <span>12.04.2026 / Design</span>
-      <h2>Jak nowoczesny design zwiększa sprzedaż?</h2>
-      <p><span data-lang="pl">O tym, dlaczego strona musi wyglądać wiarygodnie, zanim klient przeczyta ofertę.</span><span data-lang="en">Why a site must feel trustworthy before a client even reads the offer.</span></p>
-      <div class="article-mini"><span></span><span></span><span></span></div>
-    </a>
-    <a class="article-card-real ed-reveal" data-cat="seo" href="blog/seo-2026.html">
-      <span>10.04.2026 / SEO</span>
-      <h2>SEO w 2026 roku bez paniki</h2>
-      <p><span data-lang="pl">Co realnie ma znaczenie: szybkość, struktura, treść i sensowna technika.</span><span data-lang="en">What really matters: speed, structure, content and solid tech.</span></p>
+    <a class="article-card-real ed-reveal" data-cat="proces" href="blog/strona-w-48-godzin.html">
+      <span>01.12.2026 / Proces</span>
+      <h2>Strona w 48 godzin: co musi być gotowe, żeby to zadziałało</h2>
+      <p><span data-lang="pl" lang="pl">Realny proces od briefu do publikacji, lista materiałów i to, co blokuje termin najbardziej.</span> <span data-lang="en" lang="en" hidden>The real process from brief to launch, the materials it needs and what delays it most.</span></p>
       <div class="article-mini"><span></span><span></span></div>
     </a>
-    <a class="article-card-real ed-reveal" data-cat="branding" href="blog/branding-premium.html">
-      <span>13.04.2026 / Branding</span>
-      <h2>Premium branding online</h2>
-      <p><span data-lang="pl">Jak sprawić, żeby marka wyglądała pewnie, drożej i bardziej spójnie.</span><span data-lang="en">How to make a brand feel confident, premium and consistent.</span></p>
+    <a class="article-card-real article-card-real--featured ed-reveal" data-cat="biznes" href="blog/ile-kosztuje-strona-2026.html">
+      <span>01.12.2026 / Biznes</span>
+      <h2>Ile kosztuje strona internetowa dla małej firmy w 2026</h2>
+      <p><span data-lang="pl" lang="pl">Realne widełki, co wpływa na cenę i za co nie warto płacić. Bez „wyceny indywidualnej”.</span> <span data-lang="en" lang="en" hidden>Real price ranges for a small business site, what drives the cost and what you do not need.</span></p>
+      <div class="article-mini"><span></span><span></span><span></span></div>
+    </a>
+    <a class="article-card-real ed-reveal" data-cat="lokalne" href="blog/google-business-profile.html">
+      <span>01.12.2026 / SEO lokalne</span>
+      <h2>Google Business Profile: wizytówka, która dowozi telefony</h2>
+      <p><span data-lang="pl" lang="pl">Jak ustawić profil firmy w Google, żeby pojawiał się w Mapach i lokalnych wynikach — krok po kroku.</span> <span data-lang="en" lang="en" hidden>Set up your Google profile so it shows up in Maps and local results, step by step.</span></p>
+      <div class="article-mini"><span></span><span></span></div>
+    </a>
+    <a class="article-card-real ed-reveal" data-cat="praktyka" href="blog/checklista-strony.html">
+      <span>01.12.2026 / Praktyka</span>
+      <h2>Checklista strony: 24 punkty przed publikacją</h2>
+      <p><span data-lang="pl" lang="pl">Techniczna i treściowa lista kontrolna, którą przechodzimy przed każdym wdrożeniem. Do skopiowania.</span> <span data-lang="en" lang="en" hidden>The technical and content checklist we run before every launch. Copy it.</span></p>
+      <div class="article-mini"><span></span><span></span></div>
+    </a>
+    <a class="article-card-real ed-reveal" data-cat="performance" href="blog/wydajnosc-personalizacja.html">
+      <span>13.04.2026 / Performance</span>
+      <h2>Szybkość strony: plan naprawy od 2 s do 0,8 s</h2>
+      <p><span data-lang="pl" lang="pl">Dlaczego szybkość, bezpieczeństwo i personalizacja decydują o tym, czy strona zamienia ruch w klientów.</span> <span data-lang="en" lang="en" hidden>Why speed, security and restraint decide whether traffic turns into clients.</span></p>
       <div class="article-mini"><span></span><span></span></div>
     </a>
     <a class="article-card-real ed-reveal" data-cat="konwersja" href="blog/ux-konwersja.html">
       <span>13.04.2026 / Konwersja</span>
-      <h2>UX, copy i zapytania</h2>
-      <p><span data-lang="pl">Jak ułożyć stronę, żeby użytkownik wiedział, co zrobić dalej.</span><span data-lang="en">How to arrange a site so users know what to do next.</span></p>
+      <h2>UX i copy: jak ułożyć stronę, żeby ludzie pisali</h2>
+      <p><span data-lang="pl" lang="pl">Ścieżka od pierwszej sekcji do formularza: układ, tekst i psychologia decyzji w praktyce.</span> <span data-lang="en" lang="en" hidden>From the first section to the form: layout, copy and the psychology of deciding.</span></p>
       <div class="article-mini"><span></span><span></span></div>
     </a>
-    <a class="article-card-real ed-reveal" data-cat="seo" href="blog/wydajnosc-personalizacja.html">
-      <span>13.04.2026 / Performance</span>
-      <h2>Szybkość też wygląda premium</h2>
-      <p><span data-lang="pl">Wolna strona psuje efekt, nawet jeśli jest ładna. Tu jest plan naprawy.</span><span data-lang="en">A slow site ruins the effect even if it looks good. Here is the fix plan.</span></p>
+    <a class="article-card-real ed-reveal" data-cat="branding" href="blog/branding-premium.html">
+      <span>13.04.2026 / Branding</span>
+      <h2>Premium branding online: co sprawia, że marka wygląda drożej</h2>
+      <p><span data-lang="pl" lang="pl">Marka premium to nie złoto i nie luksusowy krój. To spójność, konkret i powściągliwość w każdym punkcie kontaktu.</span> <span data-lang="en" lang="en" hidden>Premium is not gold accents. It is consistency, restraint and proof at every touchpoint.</span></p>
+      <div class="article-mini"><span></span><span></span></div>
+    </a>
+    <a class="article-card-real ed-reveal" data-cat="design" href="blog/design-sprzedaz.html">
+      <span>12.04.2026 / Design</span>
+      <h2>Design, który sprzedaje: 9 decyzji, które zmieniają wynik</h2>
+      <p><span data-lang="pl" lang="pl">Konkretne wzorce z projektów stron: hierarchia, dowody zaufania i ścieżka do zapytania. Bez teorii.</span> <span data-lang="en" lang="en" hidden>Patterns from real projects: hierarchy, trust signals and a clear path to the enquiry.</span></p>
+      <div class="article-mini"><span></span><span></span></div>
+    </a>
+    <a class="article-card-real ed-reveal" data-cat="seo" href="blog/seo-2026.html">
+      <span>10.04.2026 / SEO</span>
+      <h2>SEO i SGE w 2026: jak wejść do wyników AI</h2>
+      <p><span data-lang="pl" lang="pl">Co robić, gdy AI odpowiada przed Google: struktura, dane i treść, którą cytują modele.</span> <span data-lang="en" lang="en" hidden>What to do when AI answers before Google does: structure, data and content models quote.</span></p>
       <div class="article-mini"><span></span><span></span></div>
     </a>
   </section>
 
   <section class="cta-strip">
-    <h2><span data-lang="pl">Chcesz blog na swojej stronie?</span><span data-lang="en">Want a blog on your site?</span></h2>
-    <p><span data-lang="pl">Mogę zrobić blog jako część strony, z dobrym układem wpisów, SEO i stylem pasującym do marki.</span><span data-lang="en">I can build a blog as part of your site, with article layout, SEO and brand-matched style.</span></p>
-    <a class="price-card__cta" href="index.html#contact"><span data-lang="pl">Zapytaj o blog</span><span data-lang="en">Ask about blog</span></a>
+    <h2><span data-lang="pl" lang="pl">Chcesz blog na swojej stronie?</span> <span data-lang="en" lang="en" hidden>Want a blog on your site?</span></h2>
+    <p><span data-lang="pl" lang="pl">Mogę zrobić blog jako część strony, z dobrym układem wpisów, SEO i stylem pasującym do marki.</span> <span data-lang="en" lang="en" hidden>I can build a blog as part of your site, with article layout, SEO and brand-matched style.</span></p>
+    <a class="price-card__cta" href="index.html#contact"><span data-lang="pl" lang="pl">Zapytaj o blog</span> <span data-lang="en" lang="en" hidden>Ask about blog</span></a>
   </section>
 </main>
 
 <footer class="ed-footer">
   <div>
     <a class="ed-footer__brand" href="index.html">VANTIA Studio</a>
-    <p><span data-lang="pl">Blog o stronach, które wyglądają i działają lepiej.</span><span data-lang="en">Blog about sites that look and work better.</span></p>
+    <p class="ed-footer__fine"><span data-lang="pl" lang="pl">Wyry, śląskie</span><span data-lang="en" lang="en" hidden>Wyry, Poland</span> · <a href="tel:+48533146211">533 146 211</a></p>
+    <p><span data-lang="pl" lang="pl">Blog o stronach, które wyglądają i działają lepiej.</span> <span data-lang="en" lang="en" hidden>Blog about sites that look and work better.</span></p>
     <button class="footer__email-btn" type="button" aria-label="vantia.official@interia.com - Copy email address">
       <span class="footer__email-text">vantia.official@interia.com</span>
       <span class="footer__email-tooltip">
-        <span data-lang="pl">Skopiowano</span>
-        <span data-lang="en">Copied</span>
+        <span data-lang="pl" lang="pl">Skopiowano</span>
+        <span data-lang="en" lang="en" hidden>Copied</span>
       </span>
     </button>
   </div>
   <nav class="ed-footer__links" aria-label="Stopka">
-    <a href="index.html#pricing"><span data-lang="pl">Cennik</span><span data-lang="en">Pricing</span></a>
+    <a href="index.html#pricing"><span data-lang="pl" lang="pl">Cennik</span> <span data-lang="en" lang="en" hidden>Pricing</span></a>
     <a href="portfolio.html">Portfolio</a>
-    <a href="privacy.html"><span data-lang="pl">Prywatność</span><span data-lang="en">Privacy</span></a>
-    <a href="terms.html"><span data-lang="pl">Regulamin</span><span data-lang="en">Terms</span></a>
+    <a href="privacy.html"><span data-lang="pl" lang="pl">Prywatność</span> <span data-lang="en" lang="en" hidden>Privacy</span></a>
+    <a href="o-mnie.html"><span data-lang="pl" lang="pl">O mnie</span> <span data-lang="en" lang="en" hidden>About</span></a>
+    <a href="terms.html"><span data-lang="pl" lang="pl">Regulamin</span> <span data-lang="en" lang="en" hidden>Terms</span></a>
   </nav>
-  <p class="ed-footer__fine">&copy; 2026 VANTIA Studio. <span data-lang="pl">Wszelkie prawa zastrzeżone.</span><span data-lang="en">All rights reserved.</span></p>
+  <p class="ed-footer__fine">&copy; 2026 VANTIA Studio. <span data-lang="pl" lang="pl">Wszelkie prawa zastrzeżone.</span> <span data-lang="en" lang="en" hidden>All rights reserved.</span></p>
 </footer>
 
 <!-- ═══ COOKIE BANNER ═══ -->
 <div class="cookie" role="dialog" aria-label="Cookie consent">
   <div class="cookie__inner">
     <div class="cookie__title">
-      <span data-lang="pl">Ciasteczka</span>
-      <span data-lang="en">Cookies</span>
+      <span data-lang="pl" lang="pl">Ciasteczka</span>
+      <span data-lang="en" lang="en" hidden>Cookies</span>
     </div>
     <p class="cookie__text">
-      <span data-lang="pl">Używamy ciasteczek do analizy ruchu i ulepszania VANTIA. Czy wyrażasz zgodę?</span>
-      <span data-lang="en">We use cookies to analyze traffic and improve VANTIA. Do you consent?</span>
+      <span data-lang="pl" lang="pl">Używamy ciasteczek do analizy ruchu i ulepszania VANTIA. Czy wyrażasz zgodę?</span>
+      <span data-lang="en" lang="en" hidden>We use cookies to analyze traffic and improve VANTIA. Do you consent?</span>
     </p>
     <div class="cookie__actions">
       <button class="cookie__btn cookie__btn--accept">
-        <span data-lang="pl">Akceptuję</span>
-        <span data-lang="en">Accept</span>
+        <span data-lang="pl" lang="pl">Akceptuję</span>
+        <span data-lang="en" lang="en" hidden>Accept</span>
       </button>
       <button class="cookie__btn cookie__btn--decline">
-        <span data-lang="pl">Odrzucam</span>
-        <span data-lang="en">Decline</span>
+        <span data-lang="pl" lang="pl">Odrzucam</span>
+        <span data-lang="en" lang="en" hidden>Decline</span>
       </button>
     </div>
   </div>
 </div>
 
-<script src="script.min.js?v=20261134" defer></script>
+<script src="script.min.js?v=20261210" defer></script>
 </body>
 </html>

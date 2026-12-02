@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en" data-active-lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>UX and copy: arrange a page so people actually write</title>
+<meta name="description" content="From the first section to the form: page layout, copy and the psychology of deciding. See where visitors drop off and what to fix first on your own site."/>
+<meta name="author" content="VANTIA Studio"/>
+<meta name="robots" content="index, follow"/>
+<meta name="language" content="en"/>
+<meta property="og:type" content="article"/>
+<meta property="og:url" content="https://vantia.vercel.app/en/blog/ux-konwersja.html"/>
+<meta property="og:title" content="UX and copy: arrange a page so people actually write"/>
+<meta property="og:description" content="From the first section to the form: layout, copy and the psychology of deciding."/>
+<meta property="og:image" content="https://vantia.vercel.app/assets/og/en/ux-konwersja.png"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="UX and copy: arrange a page so people actually write"/>
+<meta name="twitter:description" content="From the first section to the form: layout, copy and the psychology of deciding."/>
+<meta name="twitter:image" content="https://vantia.vercel.app/assets/og/en/ux-konwersja.png"/>
+<link rel="alternate" hreflang="pl" href="https://vantia.vercel.app/blog/ux-konwersja.html"/>
+<link rel="alternate" hreflang="en" href="https://vantia.vercel.app/en/blog/ux-konwersja.html"/>
+<link rel="alternate" hreflang="x-default" href="https://vantia.vercel.app/blog/ux-konwersja.html"/>
+<link rel="canonical" href="https://vantia.vercel.app/en/blog/ux-konwersja.html" href="https://vantia.vercel.app/blog/ux-konwersja.html"/>
+<link rel="shortcut icon" href="../../favicon.png" type="image/png">
+<link rel="icon" href="../../favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="../../favicon.png">
+    <noscript></noscript>
+
+<link rel="preload" href="../../assets/fonts/cormorant-garamond-400-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/outfit-400-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../fonts.css?v=20261201">
+<link rel="stylesheet" href="../../styles.min.css?v=20261208">
+<script>
+  (function () {
+    try {
+      var storedLang = localStorage.getItem('vantia-lang');
+      var initialLang = storedLang || 'pl';
+      var storedTheme = localStorage.getItem('vantia-theme');
+      var initialTheme = storedTheme || 'dark';
+      document.documentElement.setAttribute('data-active-lang', initialLang);
+      document.documentElement.setAttribute('lang', initialLang === 'pl' ? 'pl-PL' : 'en');
+      document.documentElement.setAttribute('data-theme', initialTheme);
+    } catch (e) {}
+  })();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "UX, copy and enquiries — how to arrange a page so people write",
+  "author": {
+    "@type": "Person",
+    "name": "Paweł",
+    "url": "https://vantia.vercel.app/"
+  },
+  "datePublished": "2026-04-13",
+  "image": "https://vantia.vercel.app/assets/og/en/ux-konwersja.png",
+  "publisher": {
+    "@type": "Organization",
+    "name": "VANTIA Studio",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://vantia.vercel.app/favicon.png",
+      "width": 512,
+      "height": 512
+    }
+  },
+  "dateModified": "2026-12-01",
+  "inLanguage": "en",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://vantia.vercel.app/en/blog/ux-konwersja.html"
+  },
+  "description": "From the first section to the form: layout, copy and the psychology of deciding.",
+  "articleSection": "Conversion",
+  "wordCount": 861
+}
+</script>
+</head>
+<body class="landing-editorial site-bento">
+<a href="#main" class="ed-skip skip-link">
+  
+  <span>Skip to content</span>
+</a>
+<div class="ed-progress scroll-progress" aria-hidden="true"></div>
+
+<header class="ed-nav" data-ed-nav>
+  <a class="ed-nav__brand" href="../../index.html"><span>VANTIA</span><span>Studio</span></a>
+  <nav class="ed-nav__links" aria-label="Główna nawigacja">
+    <a href="../../index.html#work"> <span>Work</span></a>
+    <a href="../../index.html#disciplines"> <span>Services</span></a>
+    <a href="../../index.html#pricing"> <span>Pricing</span></a>
+    <a href="../../portfolio.html">Portfolio</a>
+    <a href="../../blog.html">Blog</a>
+  </nav>
+  <div class="ed-nav__actions">
+    <div class="lang-switch ed-lang-switch">
+      <button class="lang-switch__btn is-active" type="button" data-lang-btn="pl">PL</button>
+      <button class="lang-switch__btn" type="button" data-lang-btn="en">EN</button>
+    </div>
+    <div class="theme-switch ed-theme-switch">
+      <button class="theme-switch__btn is-active" type="button" data-theme-btn="light">
+         <span>Light</span>
+      </button>
+      <button class="theme-switch__btn" type="button" data-theme-btn="dark">
+         <span>Dark</span>
+      </button>
+    </div>
+    <a class="ed-nav__commission magnetic" href="../../index.html#contact"> <span>Contact</span></a>
+  </div>
+  <button class="ed-nav__toggle" type="button" aria-label="Otwórz menu" aria-expanded="false" data-ed-menu-toggle><span></span><span></span></button>
+</header>
+
+<div class="ed-mobile" inert data-ed-mobile-menu>
+  <nav class="ed-mobile__panel" aria-label="Menu mobilne">
+    <div class="ed-mobile__controls">
+      <div class="lang-switch">
+        <button class="lang-switch__btn is-active" type="button" data-lang-btn="pl">PL</button>
+        <button class="lang-switch__btn" type="button" data-lang-btn="en">EN</button>
+      </div>
+      <div class="theme-switch">
+        <button class="theme-switch__btn is-active" type="button" data-theme-btn="light">
+           <span>Light</span>
+        </button>
+        <button class="theme-switch__btn" type="button" data-theme-btn="dark">
+           <span>Dark</span>
+        </button>
+      </div>
+    </div>
+    <a href="../../index.html#work"> <span>Work</span></a>
+    <a href="../../index.html#disciplines"> <span>Services</span></a>
+    <a href="../../index.html#pricing"> <span>Pricing</span></a>
+    <a href="../../portfolio.html">Portfolio</a>
+    <a href="../../blog.html">Blog</a>
+    <a href="../../index.html#contact"> <span>Contact</span></a>
+  </nav>
+</div>
+
+<main id="main">
+<a href="../../blog.html" class="back-link">←  <span>Back to blog</span></a>
+<article>
+<div class="meta"><time datetime="2026-04-13">13.04.2026</time> | CONVERSION | Paweł, VANTIA Studio</div>
+<h1>UX, copy and enquiries — <b>how to arrange a page so people write</b></h1>
+<div class="content">
+<p>Most sites do not have a traffic problem. They have a problem with the visitor not knowing what to do next. Conversion is not one magic button, it is a series of small decisions made by someone seeing your company for the first time. Below is the order in which those decisions happen.</p>
+<figure class="article-figure"><img src="../../assets/img/1534438327276-14e5300c3a48-1200.webp" srcset="../../assets/img/1534438327276-14e5300c3a48-1000.webp 1000w, ../../assets/img/1534438327276-14e5300c3a48-1200.webp 1200w" sizes="(max-width: 60rem) 100vw, 760px" alt="FitCoach site concept — the path from headline to sign-up" width="1200" height="800" loading="lazy" decoding="async"></figure>
+
+
+<h2>Stage 1: Is this for me? (0–3 seconds)</h2>
+<p>The visitor scans the headline and the first paragraph. If they do not find their situation there, they go back to Google. So the headline states who the service is for and the subheading adds the effect. "A site that looks good and brings enquiries" beats "comprehensive digital solutions", because the first sentence can be verified.</p>
+
+<h2>Stage 2: Can I trust this? (3–15 seconds)</h2>
+<p>After the headline the eye goes to proof: work, price, reviews, the author's face. Without them the question "does this even work" appears. Three things worth placing high: a concrete project, a public price and the name of the person responsible.</p>
+
+<h2>Stage 3: How much is it and what exactly do I get? (15–60 seconds)</h2>
+<p>Pricing does not need a nine-column table. Three packages with a scope and one difference that can be understood in a single sentence are enough. The key rule: the difference between packages is described by outcome, not by page count.</p>
+
+<h2>Stage 4: Is this risky? (the decision)</h2>
+<p>The last barrier is fear. The usual worries: "I will pay and not get what I want", "I will not be able to edit it", "it will take weeks". Each has one concrete element on the page: scope in the terms, information about what you get after launch, the delivery time. That is copywriting work, not decoration.</p>
+<div class="highlight">The single most useful sentence: "What exactly do I get, and when?" — answer it on the page, not in an email.</div>
+
+<h2>The section structure that works</h2>
+<ul>
+<li><strong>Hero:</strong> for whom, what, in what time, a button.</li>
+<li><strong>Proof:</strong> a project, or three specifics about the process.</li>
+<li><strong>Offer:</strong> packages, scopes, price ranges.</li>
+<li><strong>Objections:</strong> an FAQ with real questions from emails.</li>
+<li><strong>Contact:</strong> two fields and a clear response time.</li>
+</ul>
+
+<h2>Copy: write sentences that can be checked</h2>
+<p>Good website copy is like instructions, not like a poem. Our rules: present tense, active voice, one thought per sentence, twenty words maximum. Instead of "We guarantee the highest quality of services" — "I check every site on a phone before launch". The second version can be verified, and that is why it is credible.</p>
+
+<h2>A form that does not scare people away</h2>
+<p>Name and contact. The rest will appear in the first email anyway. Also: a label above the field (not a placeholder as the only description), an error message next to the field, a confirmation after sending and a note on when you will reply. A form with ten fields does not collect better enquiries — it collects fewer.</p>
+
+<h2>Phone vs desktop</h2>
+<p>On mobile the first button must be visible without scrolling. A sticky bar at the bottom with two actions (write, call) works if it does not cover content and can be dismissed. The on-screen keyboard must not hide a form field — the most common flaw we see in ready-made templates.</p>
+
+<h2>Measuring without illusions</h2>
+<p>Set two events: contact click and form submission. Check them weekly, not hourly. If traffic grows and enquiries stall, the problem is the copy or the price. If both fall, the problem is visibility, not the button.</p>
+<p>See how this looks in practice: the <a href="../../portfolio.html">site concepts</a> show different industries inside the same decision structure.</p>
+
+<h2>Copy section by section</h2>
+<p>Writing goes faster when every place has a clear job. Our text skeleton:</p>
+<ul>
+<li><strong>Headline:</strong> for whom + what + differentiator. Twelve words maximum.</li>
+<li><strong>Subheading:</strong> one sentence developing the headline, with a specific (time, price, scope).</li>
+<li><strong>Proof:</strong> a project, a number, a client name, or the process in three steps.</li>
+<li><strong>Offer:</strong> three packages, each with a scope and a price or range.</li>
+<li><strong>FAQ:</strong> five questions that really arrived by email. Answers up to three sentences.</li>
+<li><strong>Contact:</strong> form, phone, response time.</li>
+</ul>
+<p>If a section has none of those jobs, it probably is not needed.</p>
+
+<h2>Testing without a budget</h2>
+<p>You do not need a lab to find the biggest problem. Five people who do not know your business are enough. Give them one task: "find out how much this service costs and send an enquiry". Watch where they stop and note the first three places. That is usually the whole fix list.</p>
+<p>An even faster test: open the site on a phone and count how many times you scroll before you see a price. More than three means the price sits too far down the page. Third: read the headline out loud. If it sounds like a slide from a presentation, it is not a headline.</p>
+
+<h2>Checklist before launch</h2>
+<ul>
+<li>Does the first mobile screen hold the headline, the sentence and the button?</li>
+<li>Is the price visible before the first "write to us"?</li>
+<li>Does every section have one call to action?</li>
+<li>Does the FAQ answer objections rather than questions about the company?</li>
+<li>Does the form have at most three fields?</li>
+<li>After sending, is it clear what happened and when the reply arrives?</li>
+</ul>
+<h2>Who writes this</h2>
+<p><strong>Paweł, VANTIA Studio.</strong> I design and build websites for small businesses. See <a href="../../index.html#pricing">pricing</a>, <a href="../../portfolio.html">site concepts</a> and <a href="../../index.html#contact">how to get in touch</a>.</p>
+<h2>Read next</h2>
+<ul>
+<li><a href="branding-premium.html">Premium branding online: what makes a brand look pricier</a></li>
+<li><a href="checklista-strony.html">Website checklist: 24 points before launch</a></li>
+<li><a href="../../portfolio.html">Six site concepts</a></li>
+
+<li><a href="seo-2026.html">SEO and AI answers in 2026: getting into AI results</a></li></ul>
+</div>
+</article>
+</main>
+
+<footer class="ed-footer">
+  <div>
+    <a class="ed-footer__brand" href="../../index.html">VANTIA Studio</a>
+    <p class="ed-footer__fine"><span>Wyry, Poland</span> · <a href="tel:+48533146211">533 146 211</a></p>
+    <p> <span>Premium websites, landing pages and simple web apps.</span></p>
+    <button class="footer__email-btn" type="button" aria-label="vantia.official@interia.com - Copy email address">
+      <span class="footer__email-text">vantia.official@interia.com</span>
+      <span class="footer__email-tooltip">
+        
+        <span>Copied</span>
+      </span>
+    </button>
+  </div>
+  <nav class="ed-footer__links" aria-label="Stopka">
+    <a href="../../index.html#work"> <span>Work</span></a>
+    <a href="../../portfolio.html">Portfolio</a>
+    <a href="../../blog.html">Blog</a>
+    <a href="../privacy.html"> <span>Privacy</span></a>
+    <a href="../terms.html"> <span>Terms</span></a>
+    <a href="../about.html">About</a>
+  </nav>
+  <p class="ed-footer__fine">&copy; 2026 VANTIA Studio.  <span>All rights reserved.</span></p>
+</footer>
+
+<div class="cookie" role="dialog" aria-label="Cookie consent">
+  <div class="cookie__inner">
+    <div class="cookie__title">
+      
+      <span>Cookies</span>
+    </div>
+    <p class="cookie__text">
+      
+      <span>We use cookies to analyze traffic and improve VANTIA. Do you consent?</span>
+    </p>
+    <div class="cookie__actions">
+      <button class="cookie__btn cookie__btn--accept">
+        
+        <span>Accept</span>
+      </button>
+      <button class="cookie__btn cookie__btn--decline">
+        
+        <span>Decline</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<script src="../../script.min.js?v=20261210" defer></script>
+</body>
+</html>
