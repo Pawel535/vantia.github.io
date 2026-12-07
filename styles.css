@@ -4902,4 +4902,6 @@ body.landing-editorial.site-bento .ed-footer__links a{
 
 body.landing-editorial.site-bento .bt-tile--project{gap:.7rem}
 
-body.landing-editorial.site-bento .bt-tile--project .bt-tag{margin-bottom:.85rem}
+
+body.landing-editorial.site-bento .bt-tile--project>div{display:grid;gap:1.25rem}
+body.landing-editorial.site-bento .bt-tile--project .bt-tag{margin-bottom:0}
