@@ -4900,8 +4900,14 @@ body.landing-editorial.site-bento .ed-footer__links a{
 .article-figure img{width:100%;height:auto;border:1px solid var(--bt-line);border-radius:var(--bt-radius)}
 .article-figure figcaption{font-family:var(--ed-mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--bt-muted);margin-top:12px}
 
-body.landing-editorial.site-bento .bt-tile--project{gap:.7rem}
-
-
-body.landing-editorial.site-bento .bt-tile--project>div{display:grid;gap:1.25rem}
-body.landing-editorial.site-bento .bt-tile--project .bt-tag{margin-bottom:0}
+/* Project tile rhythm: number / label / name / description */
+body.landing-editorial.site-bento .bt-tile--project{gap:.875rem}
+body.landing-editorial.site-bento .bt-tile--project>div{
+  display:flex;
+  flex-direction:column;
+}
+body.landing-editorial.site-bento .bt-tile--project .bt-tag{
+  align-self:flex-start;
+  margin-bottom:1.25rem;
+}
+body.landing-editorial.site-bento .bt-tile--project .bt-tile__title{margin-bottom:.5rem}
