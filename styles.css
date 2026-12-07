@@ -4911,3 +4911,8 @@ body.landing-editorial.site-bento .bt-tile--project .bt-tag{
   margin-bottom:1rem;
 }
 body.landing-editorial.site-bento .bt-tile--project .bt-tile__title{margin-bottom:.5rem}
+
+/* Blog cards: hide decorative placeholder bars on touch / narrow screens */
+@media (hover:none), (pointer:coarse), (max-width:700px){
+  body.landing-editorial.site-bento .article-mini{display:none}
+}
