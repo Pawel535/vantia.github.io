@@ -4916,3 +4916,14 @@ body.landing-editorial.site-bento .bt-tile--project .bt-tile__title{margin-botto
 @media (hover:none), (pointer:coarse), (max-width:700px){
   body.landing-editorial.site-bento .article-mini{display:none}
 }
+
+/* English pricing: EUR conversion note */
+body.landing-editorial.site-bento .pricing-eur-note{
+  max-width:var(--bt-max);
+  margin:1rem auto 0;
+  font-family:'DM Mono',monospace;
+  font-size:.66rem;
+  line-height:1.6;
+  letter-spacing:.02em;
+  color:var(--bt-faint);
+}
