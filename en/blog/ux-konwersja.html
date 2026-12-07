@@ -20,7 +20,7 @@
 <link rel="alternate" hreflang="pl" href="https://vantia.vercel.app/blog/ux-konwersja.html"/>
 <link rel="alternate" hreflang="en" href="https://vantia.vercel.app/en/blog/ux-konwersja.html"/>
 <link rel="alternate" hreflang="x-default" href="https://vantia.vercel.app/blog/ux-konwersja.html"/>
-<link rel="canonical" href="https://vantia.vercel.app/en/blog/ux-konwersja.html" href="https://vantia.vercel.app/blog/ux-konwersja.html"/>
+<link rel="canonical" href="https://vantia.vercel.app/en/blog/ux-konwersja.html"/>
 <link rel="shortcut icon" href="../../favicon.png" type="image/png">
 <link rel="icon" href="../../favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="../../favicon.png">
@@ -29,17 +29,14 @@
 <link rel="preload" href="../../assets/fonts/cormorant-garamond-400-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/outfit-400-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../fonts.css?v=20261201">
-<link rel="stylesheet" href="../../styles.min.css?v=20261208">
+<link rel="stylesheet" href="../../styles.min.css?v=20261213">
 <script>
   (function () {
     try {
-      var storedLang = localStorage.getItem('vantia-lang');
-      var initialLang = storedLang || 'pl';
       var storedTheme = localStorage.getItem('vantia-theme');
-      var initialTheme = storedTheme || 'dark';
-      document.documentElement.setAttribute('data-active-lang', initialLang);
-      document.documentElement.setAttribute('lang', initialLang === 'pl' ? 'pl-PL' : 'en');
-      document.documentElement.setAttribute('data-theme', initialTheme);
+      document.documentElement.setAttribute('data-active-lang', 'en');
+      document.documentElement.setAttribute('lang', 'en');
+      document.documentElement.setAttribute('data-theme', storedTheme || 'dark');
     } catch (e) {}
   })();
 </script>
@@ -85,18 +82,18 @@
 <div class="ed-progress scroll-progress" aria-hidden="true"></div>
 
 <header class="ed-nav" data-ed-nav>
-  <a class="ed-nav__brand" href="../../index.html"><span>VANTIA</span><span>Studio</span></a>
-  <nav class="ed-nav__links" aria-label="Główna nawigacja">
-    <a href="../../index.html#work"> <span>Work</span></a>
-    <a href="../../index.html#disciplines"> <span>Services</span></a>
-    <a href="../../index.html#pricing"> <span>Pricing</span></a>
-    <a href="../../portfolio.html">Portfolio</a>
-    <a href="../../blog.html">Blog</a>
+  <a class="ed-nav__brand" href="../index.html"><span>VANTIA</span><span>Studio</span></a>
+  <nav class="ed-nav__links" aria-label="Main navigation">
+    <a href="../index.html#work"> <span>Work</span></a>
+    <a href="../index.html#disciplines"> <span>Services</span></a>
+    <a href="../index.html#pricing"> <span>Pricing</span></a>
+    <a href="../portfolio.html">Portfolio</a>
+    <a href="../blog.html">Blog</a>
   </nav>
   <div class="ed-nav__actions">
     <div class="lang-switch ed-lang-switch">
-      <button class="lang-switch__btn is-active" type="button" data-lang-btn="pl">PL</button>
-      <button class="lang-switch__btn" type="button" data-lang-btn="en">EN</button>
+      <button class="lang-switch__btn" type="button" data-lang-btn="pl">PL</button>
+      <button class="lang-switch__btn is-active" type="button" data-lang-btn="en">EN</button>
     </div>
     <div class="theme-switch ed-theme-switch">
       <button class="theme-switch__btn is-active" type="button" data-theme-btn="light">
@@ -106,17 +103,17 @@
          <span>Dark</span>
       </button>
     </div>
-    <a class="ed-nav__commission magnetic" href="../../index.html#contact"> <span>Contact</span></a>
+    <a class="ed-nav__commission magnetic" href="../index.html#contact"> <span>Contact</span></a>
   </div>
-  <button class="ed-nav__toggle" type="button" aria-label="Otwórz menu" aria-expanded="false" data-ed-menu-toggle><span></span><span></span></button>
+  <button class="ed-nav__toggle" type="button" aria-label="Open menu" aria-expanded="false" data-ed-menu-toggle><span></span><span></span></button>
 </header>
 
 <div class="ed-mobile" inert data-ed-mobile-menu>
-  <nav class="ed-mobile__panel" aria-label="Menu mobilne">
+  <nav class="ed-mobile__panel" aria-label="Mobile menu">
     <div class="ed-mobile__controls">
       <div class="lang-switch">
-        <button class="lang-switch__btn is-active" type="button" data-lang-btn="pl">PL</button>
-        <button class="lang-switch__btn" type="button" data-lang-btn="en">EN</button>
+        <button class="lang-switch__btn" type="button" data-lang-btn="pl">PL</button>
+        <button class="lang-switch__btn is-active" type="button" data-lang-btn="en">EN</button>
       </div>
       <div class="theme-switch">
         <button class="theme-switch__btn is-active" type="button" data-theme-btn="light">
@@ -127,17 +124,17 @@
         </button>
       </div>
     </div>
-    <a href="../../index.html#work"> <span>Work</span></a>
-    <a href="../../index.html#disciplines"> <span>Services</span></a>
-    <a href="../../index.html#pricing"> <span>Pricing</span></a>
-    <a href="../../portfolio.html">Portfolio</a>
-    <a href="../../blog.html">Blog</a>
-    <a href="../../index.html#contact"> <span>Contact</span></a>
+    <a href="../index.html#work"> <span>Work</span></a>
+    <a href="../index.html#disciplines"> <span>Services</span></a>
+    <a href="../index.html#pricing"> <span>Pricing</span></a>
+    <a href="../portfolio.html">Portfolio</a>
+    <a href="../blog.html">Blog</a>
+    <a href="../index.html#contact"> <span>Contact</span></a>
   </nav>
 </div>
 
 <main id="main">
-<a href="../../blog.html" class="back-link">←  <span>Back to blog</span></a>
+<a href="../blog.html" class="back-link">←  <span>Back to blog</span></a>
 <article>
 <div class="meta"><time datetime="2026-04-13">13.04.2026</time> | CONVERSION | Paweł, VANTIA Studio</div>
 <h1>UX, copy and enquiries — <b>how to arrange a page so people write</b></h1>
@@ -179,7 +176,7 @@
 
 <h2>Measuring without illusions</h2>
 <p>Set two events: contact click and form submission. Check them weekly, not hourly. If traffic grows and enquiries stall, the problem is the copy or the price. If both fall, the problem is visibility, not the button.</p>
-<p>See how this looks in practice: the <a href="../../portfolio.html">site concepts</a> show different industries inside the same decision structure.</p>
+<p>See how this looks in practice: the <a href="../portfolio.html">site concepts</a> show different industries inside the same decision structure.</p>
 
 <h2>Copy section by section</h2>
 <p>Writing goes faster when every place has a clear job. Our text skeleton:</p>
@@ -207,12 +204,12 @@
 <li>After sending, is it clear what happened and when the reply arrives?</li>
 </ul>
 <h2>Who writes this</h2>
-<p><strong>Paweł, VANTIA Studio.</strong> I design and build websites for small businesses. See <a href="../../index.html#pricing">pricing</a>, <a href="../../portfolio.html">site concepts</a> and <a href="../../index.html#contact">how to get in touch</a>.</p>
+<p><strong>Paweł, VANTIA Studio.</strong> I design and build websites for small businesses. See <a href="../index.html#pricing">pricing</a>, <a href="../portfolio.html">site concepts</a> and <a href="../index.html#contact">how to get in touch</a>.</p>
 <h2>Read next</h2>
 <ul>
 <li><a href="branding-premium.html">Premium branding online: what makes a brand look pricier</a></li>
 <li><a href="checklista-strony.html">Website checklist: 24 points before launch</a></li>
-<li><a href="../../portfolio.html">Six site concepts</a></li>
+<li><a href="../portfolio.html">Six site concepts</a></li>
 
 <li><a href="seo-2026.html">SEO and AI answers in 2026: getting into AI results</a></li></ul>
 </div>
@@ -221,7 +218,7 @@
 
 <footer class="ed-footer">
   <div>
-    <a class="ed-footer__brand" href="../../index.html">VANTIA Studio</a>
+    <a class="ed-footer__brand" href="../index.html">VANTIA Studio</a>
     <p class="ed-footer__fine"><span>Wyry, Poland</span> · <a href="tel:+48533146211">533 146 211</a></p>
     <p> <span>Premium websites, landing pages and simple web apps.</span></p>
     <button class="footer__email-btn" type="button" aria-label="vantia.official@interia.com - Copy email address">
@@ -232,10 +229,10 @@
       </span>
     </button>
   </div>
-  <nav class="ed-footer__links" aria-label="Stopka">
-    <a href="../../index.html#work"> <span>Work</span></a>
-    <a href="../../portfolio.html">Portfolio</a>
-    <a href="../../blog.html">Blog</a>
+  <nav class="ed-footer__links" aria-label="Footer">
+    <a href="../index.html#work"> <span>Work</span></a>
+    <a href="../portfolio.html">Portfolio</a>
+    <a href="../blog.html">Blog</a>
     <a href="../privacy.html"> <span>Privacy</span></a>
     <a href="../terms.html"> <span>Terms</span></a>
     <a href="../about.html">About</a>
